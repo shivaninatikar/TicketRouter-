@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
+    env:
+      TICKETROUTER_API_URL: https://ticketrouter-latest-it2i.onrender.com/api/tickets
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
